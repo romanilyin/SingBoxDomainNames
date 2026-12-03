@@ -146,3 +146,4 @@ workos.imgix.net
 rum.browser-intake-datadoghq.com
 patch.gg
 turbosquid.com
+desktop.chat.openai.com
