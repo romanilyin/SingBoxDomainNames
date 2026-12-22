@@ -30,6 +30,10 @@ odnoklassniki.ru
 mycdn.me
 vkplay.ru
 rustore.ru
+okcdn.ru
+st.vk.ru
+vkuserphoto.ru
+userapi.com
 
 
 qwen.ai
